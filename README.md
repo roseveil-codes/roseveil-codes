@@ -1,16 +1,39 @@
-## Hi there 👋
+<h1 align="center">🌙✨ Welcome to Roseveil’s Coding Garden ✨🌙</h1>
 
-<!--
-**roseveil-codes/roseveil-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <em>• dreamer • self-taught coder •</em><br>
+  creating magical worlds with ✨ code & imagination ✨
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🦋 About Me
+- 🌸 13-year-old self-taught coder
+- 💻 Loves making aesthetic animations + creative projects
+- 📚 Currently learning: **JavaScript**, **p5.js**, **web dev**
+- ✨ Contact me at: pjofangirl115@gmail.com
+
+---
+
+### 🧁 Languages & Tools
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-FFD1DC?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/p5.js-FCC5E4?style=for-the-badge&logo=p5.js&logoColor=black"/>
+  <img src="https://img.shields.io/badge/HTML-FFD6FF?style=for-the-badge&logo=html5&logoColor=black"/>
+  <img src="https://img.shields.io/badge/CSS-D1C4FF?style=for-the-badge&logo=css3&logoColor=black"/>
+</p>
+
+---
+
+### 🌙 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=roseveil-codes&show_icons=true&theme=rose_pine&hide_border=true"/>
+  <br>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=roseveil-codes&theme=rose_pine&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  🪽✨ “Creating code that feels like magic.” ✨🪽
+</p>
